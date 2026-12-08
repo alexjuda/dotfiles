@@ -11,12 +11,14 @@ function gwco() {
 # New worktree from branch name.
 function gwn() {
     local branch="$1"
-    local cmd1="git branch $branch"
+    local git=$(which git)
+    local cmd1="$git branch $branch"
     echo "$cmd1"
     eval "$cmd1"
 
-    local path="wt/${branch:gs/\//-/}"
-    local cmd2="git worktree add $path $branch"
+    local leaf="${branch##*/}"
+    local path="wt/$leaf"
+    local cmd2="$git worktree add $path $branch"
     echo "$cmd2"
     eval "$cmd2"
 }
