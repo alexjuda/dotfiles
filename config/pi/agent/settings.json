@@ -1,13 +1,11 @@
 {
-  "lastChangelogVersion": "1.6.0",
+  "lastChangelogVersion": "1.10.0",
   "theme": "light/dark",
   "packages": [
     "npm:@gotgenes/pi-permission-system",
     "npm:pi-skill-gate"
   ],
   "defaultProvider": "llama.cpp",
-  "defaultModel": "unsloth/Qwen3.6-35B-A3B-MTP-GGUF:Q4_K_M",
-  "defaultThinkingLevel": "medium",
   "terminal": {
     "showTerminalProgress": true
   },
@@ -23,6 +21,6 @@
   ],
   "hideThinkingBlock": true,
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "42.2.0"
+    "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "51.0.0"
   }
 }
