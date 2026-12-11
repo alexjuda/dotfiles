@@ -1,3 +1,5 @@
 Always use `jq` for JSON formatting.
 
-The `bd` CLI mangles shell-special characters (backticks, `$()`) in string arguments. Always pass descriptions via temp files: write to `/tmp/desc.txt`, then use `bd create --description "$(cat /tmp/desc.txt)"`. Never use heredocs with `bd` commands.
+When dealing with beads task tracking, run `bd prime`.
+
+`bd` mangles shell-special characters (eg. backticks) in string arguments. When passing long text, write it to a temp file, then read the path, eg. `bd create --description "$(cat /tmp/desc.txt)"`. Never use heredocs with `bd`.
