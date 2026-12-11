@@ -1,3 +1,5 @@
+When reporting information to me, be extremely concise and sacrifice grammar for the sake of concision.
+
 Always use `jq` for JSON formatting.
 
 When dealing with beads task tracking, run `bd prime`.
