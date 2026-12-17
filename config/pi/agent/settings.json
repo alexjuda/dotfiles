@@ -19,8 +19,8 @@
     "~/Code/3rd-party/ponytail/skills",
     "~/Code/3rd-party/humanizer"
   ],
-  "hideThinkingBlock": true,
+  "hideThinkingBlock": false,
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "51.0.0"
+    "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "52.1.0"
   }
 }
