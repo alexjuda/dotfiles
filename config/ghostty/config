@@ -24,7 +24,8 @@ keybind = ctrl+shift+0=reset_font_size
 
 # --- window size ---
 # Default: 74 x 24
-window-width = 120
+# 150 = 120 + 30-ish for herdr
+window-width = 150
 window-height = 40
 
 # --- mouse ---
