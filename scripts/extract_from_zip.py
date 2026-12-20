@@ -1,12 +1,9 @@
 #!/usr/bin/env python3
 
-import json
 import logging
-import re
 from urllib.parse import urlparse
 from tempfile import NamedTemporaryFile
 from argparse import ArgumentParser
-from pathlib import Path
 from http.client import HTTPSConnection
 from zipfile import ZipFile
 

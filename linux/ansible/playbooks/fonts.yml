@@ -4,7 +4,7 @@
 
   - name: find URL for nerd font symbols
     ansible.builtin.command:
-      cmd: ~/Code/dotfiles/scripts/fetch-gh-asset.py ryanoasis nerd-fonts NerdFontsSymbolsOnly.zip$ --first
+      cmd: ~/Code/dotfiles/scripts/fetch_gh_asset.py ryanoasis nerd-fonts NerdFontsSymbolsOnly.zip$ --first
     register: nerd_font_proc_out
     become_user: alex
     become: true
