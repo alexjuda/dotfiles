@@ -19,7 +19,10 @@ keybind = ctrl+shift+t=new_tab
 keybind = ctrl+shift+w=close_surface
 keybind = ctrl+page_up=previous_tab
 keybind = ctrl+page_down=next_tab
-keybind = ctrl+shift+n=new_window
+
+# Can't use the following keybind on macOS. Conflicts with "next workspce" in herdr. When I press `ctrl+alt+shift+`,
+# Ghostty takes it over even though the Ghostty keybind has no `alt`.
+# keybind = ctrl+shift+n=new_window
 
 # --- herdr integration ---
 command = /opt/homebrew/bin/herdr
