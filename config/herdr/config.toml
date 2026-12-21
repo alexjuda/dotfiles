@@ -24,7 +24,7 @@ dark_name = "kanagawa"
 # Binding layering + chord choices: see Conventions at the top of this file.
 prefix = ["ctrl+b", "ctrl+space"]
 
-new_tab = ["prefix+c", "prefix+t", "ctrl+alt+c"]
+new_tab = ["prefix+c", "prefix+t", "ctrl+alt+c", "ctrl+alt+t"]
 close_tab = ["prefix+shift+x", "ctrl+alt+x"]
 
 previous_tab = ["prefix+p", "ctrl+alt+p"]
