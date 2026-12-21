@@ -1,5 +1,5 @@
 # On macOS I have more pixels.
-font-size = 16
+font-size = 18
 
 # Reload config
 keybind = ctrl+shift+,=reload_config
