@@ -9,10 +9,16 @@
 onboarding = false
 
 [ui]
+# Effective min value seems to be 18
+sidebar_width = 18
 prompt_new_tab_name = false
 # Number of lines per mouse scroll tick. Default: 3. This gets multiplied on top of Ghostty multiplier, which is 3 by
 # default.
 mouse_scroll_lines = 1
+status_indicators = "symbols"
+# Disable visual clutter around panes.
+pane_outer_borders = false
+pane_gaps = false
 
 [theme]
 auto_switch = true
@@ -81,3 +87,9 @@ key = "ctrl+alt+m"
 type = "plugin_action"
 command = "drovr.move-pane"
 description = "move pane to tab"
+
+[ui.toast]
+delivery = "herdr"
+
+[ui.sound]
+enabled = true
