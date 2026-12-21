@@ -31,6 +31,13 @@ focus_pane_right = ["prefix+l", "ctrl+alt+l"]
 
 zoom = ["prefix+z", "ctrl+alt+z"]
 
+# previous/next_workspace default to unset in herdr, so no prefix fallback for these two.
+previous_workspace = ["ctrl+alt+shift+p"]
+next_workspace = ["ctrl+alt+shift+n"]
+workspace_picker = ["prefix+w", "ctrl+alt+w"]
+new_workspace = ["prefix+shift+n", "ctrl+alt+shift+c"]
+close_workspace = ["prefix+shift+d", "ctrl+alt+shift+d"]
+
 navigate_workspace_up = ["up", "k"]
 navigate_workspace_down = ["down", "j"]
 
