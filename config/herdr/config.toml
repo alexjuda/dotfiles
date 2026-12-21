@@ -14,9 +14,22 @@ dark_name = "kanagawa"
 
 [keys]
 # I keep default keybindings as the 1st element, adding my prefernce as the 2nd. Unless not possible.
+# Prefix-free chords are the last element of each binding; the prefix stays as fallback. ctrl+alt chosen as
+# a family free on both Linux/GNOME and macOS (see herdr keyboard docs, "Going prefix-free").
 prefix = ["ctrl+b", "ctrl+space"]
 
-new_tab = ["prefix+c", "prefix+t"]
+new_tab = ["prefix+c", "prefix+t", "ctrl+alt+c"]
+close_tab = ["prefix+shift+x", "ctrl+alt+x"]
+
+previous_tab = ["prefix+p", "ctrl+alt+p"]
+next_tab = ["prefix+n", "ctrl+alt+n"]
+
+focus_pane_left = ["prefix+h", "ctrl+alt+h"]
+focus_pane_down = ["prefix+j", "ctrl+alt+j"]
+focus_pane_up = ["prefix+k", "ctrl+alt+k"]
+focus_pane_right = ["prefix+l", "ctrl+alt+l"]
+
+zoom = ["prefix+z", "ctrl+alt+z"]
 
 navigate_workspace_up = ["up", "k"]
 navigate_workspace_down = ["down", "j"]
@@ -25,7 +38,8 @@ copy_mode = ["prefix+[", "prefix+/"]
 
 # default: prefix+s
 settings = ["prefix+,"]
-split_horizontal = ["prefix+minus", "prefix+s"]
+split_vertical = ["prefix+v", "ctrl+alt+v"]
+split_horizontal = ["prefix+minus", "prefix+s", "ctrl+alt+s"]
 
 # Config for https://github.com/AVGVSTVS96/herdr-drovr.
 # Installation: herdr plugin install AVGVSTVS96/herdr-drovr
