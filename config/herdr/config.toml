@@ -1,3 +1,11 @@
+# Conventions
+# - Keybindings are arrays: prefix default first, preference second, prefix-free ctrl+alt chord
+#   last (prefix = fallback; direct chord = hold ctrl+alt, tap one key, for daily actions).
+# - ctrl+alt: free on Linux/GNOME and macOS (no option-key composing), never collides with
+#   ghostty defaults -> ghostty needs no edits. One config shared by both OSes.
+# - Invariant: plain chord = pane/tab action, shift = one level up (p/n tabs -> shift+p/n
+#   workspaces; c new tab -> shift+c new workspace). Unset-default actions get no prefix fallback.
+
 onboarding = false
 
 [ui]
@@ -13,9 +21,7 @@ dark_name = "kanagawa"
 
 
 [keys]
-# I keep default keybindings as the 1st element, adding my prefernce as the 2nd. Unless not possible.
-# Prefix-free chords are the last element of each binding; the prefix stays as fallback. ctrl+alt chosen as
-# a family free on both Linux/GNOME and macOS (see herdr keyboard docs, "Going prefix-free").
+# Binding layering + chord choices: see Conventions at the top of this file.
 prefix = ["ctrl+b", "ctrl+space"]
 
 new_tab = ["prefix+c", "prefix+t", "ctrl+alt+c"]
