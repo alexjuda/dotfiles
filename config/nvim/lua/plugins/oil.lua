@@ -1,6 +1,8 @@
 return {
     "stevearc/oil.nvim",
     opts = {
+        -- Allow `:e .` to open dir.lua bundled with nvim 0.13+.
+        default_file_explorer = false,
         view_options = {
             show_hidden = true,
             -- Defaults to sorting by type first.
