@@ -1,8 +1,6 @@
 # Conventions
-# - Keybindings are arrays: prefix default first, preference second, prefix-free ctrl+alt chord
+# - Keybindings are arrays: prefix default first, preference second, prefix-free shift+alt chord
 #   last (prefix = fallback; direct chord = hold ctrl+alt, tap one key, for daily actions).
-# - ctrl+alt: free on Linux/GNOME and macOS (no option-key composing), never collides with
-#   ghostty defaults -> ghostty needs no edits. One config shared by both OSes.
 # - Invariant: plain chord = pane/tab action, shift = one level up (p/n tabs -> shift+p/n
 #   workspaces; c new tab -> shift+c new workspace). Unset-default actions get no prefix fallback.
 
@@ -44,11 +42,11 @@ focus_pane_right = ["prefix+l", "ctrl+alt+l"]
 zoom = ["prefix+z", "ctrl+alt+z"]
 
 # previous/next_workspace default to unset in herdr, so no prefix fallback for these two.
-previous_workspace = ["ctrl+alt+shift+p"]
-next_workspace = ["ctrl+alt+shift+n"]
+previous_workspace = ["alt+shift+p"]
+next_workspace = ["alt+shift+n"]
 workspace_picker = ["prefix+w", "ctrl+alt+w"]
-new_workspace = ["prefix+shift+n", "ctrl+alt+shift+c"]
-close_workspace = ["prefix+shift+d", "ctrl+alt+shift+d"]
+new_workspace = ["prefix+shift+n", "alt+shift+c"]
+close_workspace = ["prefix+shift+d", "alt+shift+d"]
 
 navigate_workspace_up = ["up", "k"]
 navigate_workspace_down = ["down", "j"]
@@ -71,7 +69,7 @@ command = "drovr.move-tab"
 description = "move tab to workspace"
 
 [[keys.command]]
-key = "ctrl+alt+shift+m"
+key = "alt+shift+m"
 type = "plugin_action"
 command = "drovr.move-tab"
 description = "move tab to workspace"
