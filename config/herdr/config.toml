@@ -28,6 +28,8 @@ dark_name = "kanagawa"
 # Binding layering + chord choices: see Conventions at the top of this file.
 prefix = ["ctrl+b", "ctrl+space"]
 
+toggle_sidebar = ["prefix+b", "alt+shift+b"]
+
 new_tab = ["prefix+c", "prefix+t", "ctrl+alt+c", "ctrl+alt+t"]
 close_tab = ["prefix+shift+x", "ctrl+alt+x"]
 
