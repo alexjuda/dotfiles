@@ -116,10 +116,9 @@ lazyload kubectl -- 'source <(kubectl completion zsh)'
 # Set up zoxide, cd replacement.
 lazyload z -- 'eval "$(zoxide init zsh)"'
 
-# Set up zoxide, cd replacement.
+# Shell tab completions
 lazyload bd -- 'source <(bd completion zsh)'
-
-# Chariot completions
+lazyload herdr -- 'source <(herdr completion zsh)'
 lazyload chariot -- 'source <(chariot completion zsh)'
 
 # My shell utilities
