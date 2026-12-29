@@ -89,6 +89,12 @@
           dest: ~/.zshrc
           state: link
 
+      - name: link platform-specific zsh config
+        ansible.builtin.file:
+          src: ~/Code/dotfiles/shell/.zshrc_linux.zsh
+          dest: ~/.zshrc_platform.zsh
+          state: link
+
       - name: link shell aliases
         ansible.builtin.file:
           src: ~/Code/dotfiles/shell/.bash_aliases

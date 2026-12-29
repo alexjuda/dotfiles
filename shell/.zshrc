@@ -104,9 +104,6 @@ bindkey -e
 # https://github.com/alexjuda/fini
 export FINI_DIR="~/Documents/fini-todos"
 
-# TODO: make this platform-independent
-export DOCKER_HOST="unix://$HOME/.colima/default/docker.sock"
-
 # Activate nix
 if [ -e $HOME/.nix-profile/etc/profile.d/nix.sh ]; then . $HOME/.nix-profile/etc/profile.d/nix.sh; fi # added by Nix installer
 
@@ -134,6 +131,9 @@ lazyload review_next -- 'source ~/.local/share/aj-apps/shell-scripts/git-fns.zsh
 lazyload y -- 'source ~/.local/share/aj-apps/shell-scripts/yazi-fns.zsh'
 lazyload untar -- 'source ~/.local/share/aj-apps/shell-scripts/tar-fns.zsh'
 lazyload retry -- 'source ~/.local/share/aj-apps/shell-scripts/retry-fns.zsh'
+
+# Load platform-specific config.
+source ~/.zshrc_platform.zsh
 
 # Uncomment to print startup time profile.
 # zprof
