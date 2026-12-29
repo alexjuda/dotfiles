@@ -26,6 +26,12 @@
     become_user: alex
     become: true
 
+  - name: enable ghostty's copr
+    community.general.copr:
+      name: scottames/ghostty
+    become: true
+    tags: superuser
+
   - name: enable lazygit's copr
     community.general.copr:
       name: atim/lazygit
@@ -65,7 +71,9 @@
         - fuse-libs # required for running .AppImage
         - git-crypt
         - gh
+        - ghostty
         - glances
+        - gnome-tweaks
         - htop
         - lazygit
         - nono-cli
@@ -95,11 +103,11 @@
         - com.spotify.Client
         - io.missioncenter.MissionCenter
         - io.podman_desktop.PodmanDesktop
+        - md.obsidian.Obsidian
         - org.localsend.localsend_app
         - org.signal.Signal
         - org.sqlitebrowser.sqlitebrowser
         - org.videolan.VLC
-        - org.wezfurlong.wezterm
     become: true
     tags: superuser
 
